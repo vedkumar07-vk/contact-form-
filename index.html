@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Form</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">CONTACT FORM</h1>
+        <form id="contactForm">
+            <div class="field">
+                <label for="name"><h3>Name</h3></label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="field">
+                <label for="email"><h3>Email</h3></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="field">
+                <label for="phone"><h3>Phone Number</h3></label>
+                <input type="number" id="phone" name="phone" required>
+            </div>
+            <div class="field">
+                <label for="message"><h3>Message</h3></label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="submit" type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !/^[a-zA-Z\s]+$/.test(name)) {
+                alert('Name must be letters only');
+                return;
+            }
+            if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alert('Enter a valid email');
+                return;
+            }
+            if (!phone || !/^\d+$/.test(phone)) {
+                alert('Phone number must be numbers only');
+                return;
+            }
+            if (!message) {
+                alert('Message is required');
+                return;
+            }
+
+            alert('Form submitted successfully!');
+            document.getElementById('contactForm').reset();
+        });
+    </script>
+</body>
+</html>

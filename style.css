@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e9ecef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #4c97dd, #d9d9d9);
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 450px;
+    min-height: 400px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+    font-size: 32px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 20px;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.field {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+
+.field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 70px;
+    font-size: 16px;
+    margin-top: 5px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.field input:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.4); 
+    outline: none; 
+}
+
+
+.field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 5px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+.field textarea:focus {
+    border-color: #4CAF50; 
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.4); 
+    outline: none; 
+}
+
+
+.field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit {
+    padding: 14px 25px;
+    background-color: #4c63af;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit:hover {
+    background-color: #13271b;
+    transform: translateY(-2px);
+}
+
+.submit:active {
+    transform: translateY(0);
+}
